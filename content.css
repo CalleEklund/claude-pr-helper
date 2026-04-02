@@ -1,0 +1,108 @@
+#claude-pr-helper-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  background: #6B4FBB;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(107, 79, 187, 0.4);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#claude-pr-helper-btn:hover {
+  background: #5A3EA8;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(107, 79, 187, 0.5);
+}
+
+#claude-pr-helper-btn.copied {
+  background: #2da44e;
+}
+
+#claude-pr-helper-panel {
+  position: fixed;
+  bottom: 80px;
+  right: 24px;
+  z-index: 9999;
+  background: #1c2128;
+  color: #e6edf3;
+  border: 1px solid #444c56;
+  border-radius: 12px;
+  padding: 16px;
+  width: 380px;
+  max-height: 500px;
+  overflow-y: auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  display: none;
+}
+
+#claude-pr-helper-panel.visible {
+  display: block;
+}
+
+#claude-pr-helper-panel h3 {
+  margin: 0 0 12px 0;
+  font-size: 15px;
+  color: #e6edf3;
+}
+
+#claude-pr-helper-panel .stats {
+  color: #8b949e;
+  margin-bottom: 12px;
+  font-size: 12px;
+}
+
+#claude-pr-helper-panel .actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+#claude-pr-helper-panel button {
+  background: #6B4FBB;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  flex: 1;
+}
+
+#claude-pr-helper-panel button:hover {
+  background: #5A3EA8;
+}
+
+#claude-pr-helper-panel button.secondary {
+  background: #30363d;
+  border: 1px solid #444c56;
+}
+
+#claude-pr-helper-panel button.secondary:hover {
+  background: #3d444d;
+}
+
+#claude-pr-helper-panel .preview {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 12px;
+  max-height: 280px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #8b949e;
+}
